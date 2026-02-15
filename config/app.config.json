@@ -1,0 +1,21 @@
+{
+  "default_policy": "heuristic",
+  "max_turns_default": 24,
+  "context_last_n_messages": 20,
+  "reasoning": {
+    "effort": "none",
+    "exclude": true
+  },
+  "vote": {
+    "enabled": true,
+    "majority_rule": "simple",
+    "tie_break": "roster_order",
+    "min_turns_before_vote": 6
+  },
+  "fallback_policy_for_mentions_failure": "heuristic",
+  "moderator_model_slug": "openai/gpt-5.2",
+  "safety": {
+    "max_create_per_minute_per_ip": 12,
+    "max_step_per_minute_per_ip": 60
+  }
+}

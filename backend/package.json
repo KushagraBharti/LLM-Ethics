@@ -1,0 +1,26 @@
+{
+  "name": "llm-ethiclab-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/server.ts",
+    "dev:worker": "bun --watch src/jobs/worker.ts",
+    "start": "bun run src/server.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.1.0",
+    "@fastify/rate-limit": "^10.3.0",
+    "@supabase/supabase-js": "^2.57.4",
+    "fastify": "^5.6.1",
+    "fastq": "^1.20.1",
+    "gray-matter": "^4.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "bun-types": "^1.3.9",
+    "typescript": "^5.9.3"
+  }
+}
